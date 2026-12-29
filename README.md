@@ -16,3 +16,7 @@ Python, Git, GitHub
 
 ## Historique des commits
 ![Historique](capture_commits.png)
+
+## Exécution
+Installer Python 3, puis lancer dans le dossier du projet :
+py src/main.py
