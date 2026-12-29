@@ -12,3 +12,25 @@ TP sur Git et GitHub.
 
 Convertir des grammes en kilogrammes.
 
+
+
+\## Fonctionnalités réalisées
+
+\- Conversion de grammes en kilogrammes
+
+\- Plusieurs conversions à la suite
+
+\- Refus des saisies invalides ou négatives
+
+
+
+\## Technologies utilisées
+
+Python, Git, GitHub
+
+
+
+\## Historique des commits
+
+!\[Historique](capture\_commits.png)
+
